@@ -1,0 +1,343 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #eab179;
+  color: #333;
+  line-height: 1.6;
+}
+hr{
+  border-color: #3a1d1d;
+  border-width: 1px  ;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+ background: #eab179;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo span {
+  font-weight: 800;
+  font-size: 20px;
+}
+.logo p {
+  font-size: 12px;
+  color: #666;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  color: #8b2e2e;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 8%;
+}
+
+.hero-text h1 {
+  font-size: 50px;
+  font-weight: 600;
+  color: #3a1d1d;
+}
+
+.hero-text span {
+  color: #8b2e2e;
+}
+
+.btn {
+  background: #8b2e2e;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn1 {
+  background: #8b2e2e;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn.small {
+  padding: 8px 15px;
+  font-size: 12px;
+}
+
+.icons span {
+  font-size: 25px;
+  margin: 15px 10px 0 0;
+}
+
+.hero-img img {
+  width: 250px;
+  border-radius: 50%;
+}
+
+/* MENU */
+.menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 50px 8%;
+}
+
+.menu-card {
+  background:linear-gradient(90deg,rgb(114, 76, 51),rgba(222, 122, 60, 0.279));
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.menu-card img {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+.menu-card h3 {
+  margin-bottom: 8px;
+}
+
+.menu-card .price {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #8b2e2e;
+}
+
+.menu-info {
+  padding: 20px;
+}
+
+/* FEATURED */
+.featured {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 8%;
+background:linear-gradient(90deg,rgb(114, 76, 51),rgba(222, 122, 60, 0.279));
+  border-radius: 30px;
+  margin: 50px 8%;
+}
+
+.featured-img {
+  position: relative;
+}
+
+.featured-img img {
+  width: 200px;
+  border-radius: 50%;
+}
+
+.price-tag {
+  position: absolute;
+  bottom: -10px;
+  right: -10px;
+  background: #8b2e2e;
+  color: #fff;
+  padding: 5px 15px;
+  border-radius: 20px;
+}
+
+/* APP SECTION */
+.app {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 50px 8%;
+}
+
+.app-card {
+ background:linear-gradient(90deg,rgb(114, 76, 51),rgba(222, 122, 60, 0.279));
+  border-radius: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.app-card img {
+  width: 350px;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+.app-text .store-icons img {
+  width: 40px;
+  margin: 10px;
+}
+
+/* RESERVATION */
+.reserve {
+  
+  padding: 50px 8%;
+}
+.res{
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  padding: 10px;
+}
+
+/* FOOTER */
+footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 50px 8%;
+  background: #3a1d1d;
+  color: #fff;
+}
+
+footer h3, footer h4 {
+  margin-bottom: 10px;
+}
+
+footer p {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.footer-logo p {
+  font-size: 12px;
+  color: #ccc;
+}
+.more-content {
+  display: none;
+  margin-top: 10px;
+}
+
+@media (max-width: 992px) {
+ 
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-text h1 {
+    font-size: 40px;
+  }
+  .hero-img img {
+    margin-top: 20px;
+    width: 200px;
+  }
+
+  /* MENU */
+  .menu {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* FEATURED */
+  .featured {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+  }
+
+  /* APP SECTION */
+  .app {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* FOOTER */
+  footer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* Mobiles (max-width: 600px) */
+@media (max-width: 600px) {
+  /* NAVBAR */
+  .navbar {
+    padding: 15px;
+  }
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* HERO */
+  .hero-text h1 {
+    font-size: 28px;
+  }
+  .hero-img img {
+    width: 150px;
+  }
+
+  /* MENU */
+  .menu {
+    grid-template-columns: 1fr;
+  }
+
+  /* APP SECTION */
+  .app {
+    grid-template-columns: 1fr;
+  }
+
+  /* RESERVATION */
+  .res {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  /* FOOTER */
+  footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  @media (max-width: 600px) {
+  .navbar {
+    position:relative;
+    top: 0;
+    left: 0;
+    width: 100%;
+  }
+
+  body {
+    padding-top: 80px; /* equal to navbar height so content doesn't hide */
+  }
+}
+
+}
